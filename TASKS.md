@@ -8,10 +8,10 @@ Cada um trabalha em sua branch e faz merge na `main` ao terminar.
 ## Matheus Vieira – setup e dados (branch `dados`)
 - [x] Setup do repositório, ambiente e estrutura do notebook
 - [x] Download do CSV para `data/`
-- [ ] Etapa 2: leitura do CSV com `pd.read_csv`
-- [ ] Etapa 3: conversão de `Channel` e `Region` para int64 com `replace`
-- [ ] Etapa 4: reordenação das colunas com `reindex`
-- [ ] Etapa 5: divisão 80/20 com `train_test_split`
+- [x] Etapa 2: leitura do CSV com `pd.read_csv`
+- [x] Etapa 3: conversão de `Channel` e `Region` para int64 com `replace`
+- [x] Etapa 4: reordenação das colunas com `reindex`
+- [x] Etapa 5: divisão 80/20 com `train_test_split`
 - [ ] README final (resultados e link do vídeo)
 
 ## Fernando – modelo e interação (branch `modelo`)
