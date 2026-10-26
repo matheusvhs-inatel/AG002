@@ -41,5 +41,28 @@ nova venda e mostra o canal previsto.
 - `ag2_wholesale.ipynb` – notebook com todas as etapas
 - `TASKS.md` – divisão das tarefas da dupla
 
-## Vídeo
-Link: _a definir_
+## Resultados
+
+Com `random_state=42`, o modelo usa 352 amostras de treinamento e 88 de teste.
+A acurácia no teste é **93,18%** (82 acertos em 88 amostras).
+
+| Canal | Precisão | Recall | F1-score | Amostras de teste |
+|---|---:|---:|---:|---:|
+| HoReCa | 0,950 | 0,950 | 0,950 | 60 |
+| Retail | 0,893 | 0,893 | 0,893 | 28 |
+
+A etapa 8 mostra também a matriz de confusão. Na etapa 9, informe a região
+(`0 = Lisbon`, `1 = Oporto`, `2 = Other`) e os seis gastos anuais como inteiros
+não negativos, sem separadores de milhar. O modelo exibe HoReCa ou Retail.
+
+## Entrega e vídeo
+
+Prazo: **02/11/2026**. O trabalho é em dupla e deve ser entregue como ZIP com
+todo o projeto ou por link do repositório no GitHub.
+
+O vídeo deve ter até **7 minutos** e explicar as etapas do projeto. Disponibilize
+o vídeo e o ZIP (se usado) no OneDrive ou Google Drive, com acesso para
+`renzo@inatel.br`. As instruções finais do enunciado pedem acesso público ao link
+caso a entrega seja pelo GitHub; confira a visibilidade antes da entrega.
+
+Link do vídeo: _a definir_ (pendente).
