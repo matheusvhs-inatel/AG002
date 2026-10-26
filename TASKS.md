@@ -15,10 +15,10 @@ Cada um trabalha em sua branch e faz merge na `main` ao terminar.
 - [ ] README final (resultados e link do vídeo)
 
 ## Fernando – modelo e interação (branch `modelo`)
-- [ ] Etapa 6: configuração da `DecisionTreeClassifier` e justificativa da escolha
-- [ ] Etapa 7: treino (`fit`) e classificação do teste (`predict`)
-- [ ] Etapa 8: `classification_report`, acurácia e matriz de confusão (extra: `plot_tree`)
-- [ ] Etapa 9: leitura de novos dados com `input()` e exibição de HoReCa/Retail
+- [x] Etapa 6: configuração da `DecisionTreeClassifier` e justificativa da escolha
+- [x] Etapa 7: treino (`fit`) e classificação do teste (`predict`)
+- [x] Etapa 8: `classification_report`, acurácia e matriz de confusão
+- [x] Etapa 9: leitura de novos dados com `input()` e exibição de HoReCa/Retail
 
 ## Ambos
 - [ ] Rodar o notebook do zero e revisar

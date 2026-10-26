@@ -11,12 +11,28 @@ dataset [Wholesale customers](https://archive.ics.uci.edu/dataset/292/wholesale+
 - Fernando
 
 ## Como executar
+No Windows (PowerShell), execute na pasta do projeto:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m notebook ag2_wholesale.ipynb
+```
+
+Esses comandos usam diretamente o Python do ambiente virtual, sem precisar ativá-lo
+ou alterar a política de execução do PowerShell.
+
+No Linux/macOS:
+
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-jupyter notebook ag2_wholesale.ipynb
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m notebook ag2_wholesale.ipynb
 ```
+
+No VS Code, abra o notebook e selecione **Select Kernel → Python Environments →
+.venv**. O interpretador sugerido pelo projeto é `.venv`.
+
 Execute todas as células (Kernel → Restart & Run All). A última célula pede os dados de uma
 nova venda e mostra o canal previsto.
 
